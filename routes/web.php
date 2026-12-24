@@ -31,3 +31,7 @@ Route::get('/lien-ket', function () {
     $html .= '<p><a href="' . route('xinchao', ['ten' => 'Hoa']) . '">Chào cô Hoa</a>: ' . route('xinchao', ['ten' => 'Hoa']) . '</p>';
     return $html;
 })->name('links');
+
+Route::get('/lien-he', function () {
+    return 'Thông tin liên hệ Khoa - Hệ thống quản lý giảng viên';
+})->name('lienhe');
